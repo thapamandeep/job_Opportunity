@@ -1,0 +1,55 @@
+#borderForm{
+    position: relative;
+    top: 60px;
+    left: 30%;
+    height: 470px;
+    width: 470px;
+    border-radius: 9px;
+    border:solid,rgb(12, 48, 167);
+}
+
+#title{
+    text-align: center;
+    color: rgb(12, 48, 167);
+}
+#secTitle{
+    position: relative;
+    left: 10px;
+    color: rgb(12, 48, 167);
+    font-size: 20px;
+}
+#inputBox{
+    position: relative;
+    left: 10px;
+    width: 70%;
+    height: 30px;
+}
+#expBox{
+    position: relative;
+    left: 10px;
+    width: 63%;
+    height: 30px;
+}
+#buton{
+position: relative;
+height: 30px;
+width: 20%;
+left: 70%;
+background-color: rgb(12, 48, 167);
+font-size: 20px;
+color: white;
+border-radius: 8px;
+}
+#viewbuton{
+    position: relative;
+height: 30px;
+width: 20%;
+left: 10%;
+top: 5px;
+background-color: rgb(12, 48, 167);
+font-size: 15px;
+color: white;
+border-radius: 8px;
+}
+
+
