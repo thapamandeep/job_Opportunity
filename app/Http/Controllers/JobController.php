@@ -18,16 +18,16 @@ class JobController extends Controller
         ]);
         
         $document = new Job();
-        $document -> Title_of_Job  = $data['title'];
-        $document -> Discription  = $data['discription'];
-        $document -> Experence_Year = $data['experence'];
-        $document -> Salary  = $data['salary'];
-        $document -> Country  = $data['country'];
-        $document -> State  = $data['state'];
+        $document -> job_title  = $data['title'];
+        $document -> description  = $data['discription'];
+        $document -> experience_year = $data['experence'];
+        $document -> salary  = $data['salary'];
+        $document -> country  = $data['country'];
+        $document -> state  = $data['state'];
 
-      
 
         $document->save();
+     
 
         return view('Jobform.form');
 

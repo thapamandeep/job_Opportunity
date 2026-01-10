@@ -16,22 +16,22 @@
       
     <h1 id="title" >Job Opportunity</h1>
     <label id="secTitle">Title of Job:</label>
-    <input id="inputBox" type="text" placeholder="Title of job" name="title" value="{{$job->Title_Of_Job}}"> <br><br>
+    <input id="inputBox" type="text" placeholder="Title of job" name="title" value="{{$job->job_title}}"> <br><br>
 
       <label id="secTitle">Description:</label>
-    <input id="inputBox" type="text" placeholder="enter your description" name="discription" value="{{ $job->Discription }}"> <br><br>
+    <input id="inputBox" type="text" placeholder="enter your description" name="discription" value="{{ $job->description }}"> <br><br>
 
       <label id="secTitle">Experince Year:</label>
-    <input id="expBox" type="text" placeholder="enter your experence year" name="experence" value="{{$job->Experence_Year}}"> <br><br>
+    <input id="expBox" type="text" placeholder="enter your experence year" name="experence" value="{{$job->experience_year}}"> <br><br>
 
   <label id="secTitle">Salary:</label>
-    <input id="inputBox" type="text" placeholder="salary of month" name="salary" value="{{ $job->Salary }}"> <br><br>
+    <input id="inputBox" type="text" placeholder="salary of month" name="salary" value="{{ $job->salary }}"> <br><br>
 
       <label id="secTitle">Country:</label>
-    <input id="inputBox" type="text" placeholder="enter your country" name="country" value="{{ $job->Country }}"> <br><br>
+    <input id="inputBox" type="text" placeholder="enter your country" name="country" value="{{ $job->country }}"> <br><br>
 
       <label id="secTitle">State:</label>
-    <input id="inputBox" type="text" placeholder="enter your state" name="state" value="{{ $job->State }}"> <br><br>
+    <input id="inputBox" type="text" placeholder="enter your state" name="state" value="{{ $job->state }}"> <br><br>
 
     <button id="buton" type="submit">submit</button>
  

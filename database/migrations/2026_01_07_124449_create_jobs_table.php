@@ -13,12 +13,12 @@ return new class extends Migration
     {
         Schema::create('jobs', function (Blueprint $table) {
             $table->id();
-             $table->string('Title_Of_Job');
-           $table->string('Discription');
-           $table->string('Experence_Year');
-           $table->string('Salary');
-           $table->string('Country');
-           $table->string('State');
+          $table->string('job_title');
+    $table->string('description');
+    $table->string('experience_year');
+    $table->string('salary');
+    $table->string('country');
+    $table->string('state');
             $table->timestamps();
         });
     }

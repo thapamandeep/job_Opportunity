@@ -31,17 +31,24 @@ class SiteController extends Controller
     // for data update
     public function dataUpdate(Job $job, Request $request){
         $job->update([
-            'Title_Of_Job' => $request['title'],
-            'Dscription' => $request['discription'],
-            'Experence_Year' => $request['experence'],
+            'job_title' => $request['title'],
+            'description' => $request['discription'],
+            'experience_year' => $request['experence'],
             'salary' => $request['salary'],
-            'Country' => $request['country'],
-            'State' => $request['state'],
+            'country' => $request['country'],
+            'state' => $request['state'],
         ]);
 
 
       $alljobs = Job::all();
         
         return view('Jobform.formDataview', compact('alljobs'));
+    }
+
+    // for delete data
+    public function dataDelete(Job $job){
+        $job->delete();
+        $alljobs = Job::all();
+        return redirect()->route('dataView', compact('alljobs'));
     }
 }

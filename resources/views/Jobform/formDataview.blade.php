@@ -28,6 +28,7 @@ tr:nth-child(even) {
 <body>
    <table>
     <tr>
+      <th>ID</th>
         <th>Title</th>
         <th>Description</th>
         <th>Experince year</th>
@@ -35,17 +36,20 @@ tr:nth-child(even) {
         <th>Country</th>
         <th>State</th>
         <th>Edition</th>
+        <th>Delete</th>
     </tr>
     <h1>Data View</h1>
        @foreach($alljobs as $job)
     <tr>
-        <td>{{$job->Title_Of_Job}}</td>
-        <td>{{$job->Discription}}</td>
-        <td>{{$job->Experence_Year}}</td>
-        <td>{{$job->Salary}}</td>
-        <td>{{$job->Country}}</td>
-        <td>{{$job->State}}</td>
+      <td>{{ $job->id}}</td>
+        <td>{{$job->job_title}}</td>
+        <td>{{$job->description}}</td>
+        <td>{{$job->experience_year}}</td>
+        <td>{{$job->salary}}</td>
+        <td>{{$job->country}}</td>
+        <td>{{$job->state}}</td>
         <td><a href="{{route('editData', $job->id)}}"><button>Edit</button></a></td>
+        <td><a href="{{route('deleteData', $job->id)}}"><button>Delete</button></a></td>
     </tr>
     @endforeach
     </table>

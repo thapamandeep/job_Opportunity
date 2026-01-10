@@ -22,3 +22,6 @@ Route::get('/data-edit/{job}',[SiteController::class,'dataEdit'])->name('editDat
 
 // for update data
 Route::post('/data-update/{job}',[SiteController::class,'dataUpdate'])->name('updateData');
+
+// for delete data
+Route::get('/data-delete/{job}',[SiteController::class,'dataDelete'])->name('deleteData'); 
