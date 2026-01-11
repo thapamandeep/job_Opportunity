@@ -6,6 +6,7 @@ use App\Http\Controllers\SiteController;
 use App\Http\Controllers\JobController;
 
 use App\Models\Job;
+use App\Models\Blog;
 
 // for form view
 Route::get('/',[SiteController::class,'formView'])->name('viewForm');
@@ -25,3 +26,9 @@ Route::post('/data-update/{job}',[SiteController::class,'dataUpdate'])->name('up
 
 // for delete data
 Route::get('/data-delete/{job}',[SiteController::class,'dataDelete'])->name('deleteData'); 
+
+// for blogs
+Route::get('/create-blog-form',[SiteController::class,'blogs'])->name('createBlogForm');
+
+// for blog store
+Route::post('/blog-store',[JobController::class,'blogsStore'])->name('blog-store');

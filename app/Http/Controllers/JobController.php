@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Job;
+use App\Models\Blog;
 
 class JobController extends Controller
 {
@@ -31,5 +32,28 @@ class JobController extends Controller
 
         return view('Jobform.form');
 
+    }
+
+    // for data store in blogs
+    public function blogsStore(Request $request){
+        $data = $request->validate([
+            'title'=>'required|string',
+            'description'=>'required|string',
+             'image' => 'required|image|mimes:jpg,jpeg,png,gif,webp',
+            'status'=>'required',
+            ]);
+
+
+        dd($data);
+
+    $document = new Blog();
+    $document -> title = $data['title'];
+    $document -> description = $data['description'];
+    $document -> image = $data['image'];
+    $document -> status = $data['status'];
+
+  
+
+    $document->save();
     }
 }

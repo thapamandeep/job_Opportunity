@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Job;
+use App\Models\Blog;
 
 class SiteController extends Controller
 {
@@ -50,5 +51,11 @@ class SiteController extends Controller
         $job->delete();
         $alljobs = Job::all();
         return redirect()->route('dataView', compact('alljobs'));
+    }
+
+    // for blogs
+    public function blogs(){
+
+    return view('file.blogs');
     }
 }
